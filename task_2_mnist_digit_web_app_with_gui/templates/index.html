@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MNIST Digit Recognizer</title>
+  <link rel="stylesheet" href="static/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
+
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">MNIST Digit Recognizer</h1>
+    <p class="subtitle">Click below to see predictions (0–9)</p>
+
+    <button id="btn-random" class="btn">🎲 Show Random Digit</button>
+
+    <div class="digit-box">
+      <img id="digit-img" src="" alt="Digit" class="digit-img">
+    </div>
+
+    <div id="prediction" class="prediction">No prediction yet</div>
+  </div>
+
+  <script src="static/app.js"></script>
+</body>
+</html>

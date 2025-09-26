@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-powered Email Spam Detector. Instantly check if your email is spam using machine learning. Fast, accurate, and professional email spam checker.">
+    <meta name="keywords" content="email spam detector, spam checker, AI spam detection, machine learning email filter, online spam check">
+    <meta name="author" content="Asfand Yar Ali">
+    <title>Email Spam Detector | AI ML Powered</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="background">
+        <div class="container">
+            <h1>Email Spam Detector</h1>
+            <p class="subtitle">Paste your email below and check if it's Spam or Inbox.</p>
+            <textarea id="email_text" placeholder="Paste your email here..."></textarea>
+            <button id="checkBtn" type="button">Check Spam</button>
+            <!-- Result div always below button -->
+            <div id="result" class="fade-in"></div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

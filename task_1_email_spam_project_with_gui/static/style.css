@@ -1,0 +1,121 @@
+/* General Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Glassmorphism Background Container */
+.background {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 50px 40px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    animation: slideIn 1s ease forwards;
+}
+
+h1 {
+    color: #fff;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    animation: fadeInDown 1s ease forwards;
+}
+
+.subtitle {
+    color: #e0e0e0;
+    font-size: 1rem;
+    margin-bottom: 30px;
+    animation: fadeInDown 1.2s ease forwards;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 150px;
+    border-radius: 15px;
+    border: 2px solid #fff;
+    padding: 15px;
+    font-size: 16px;
+    resize: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+}
+
+textarea::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+textarea:focus {
+    border-color: #00ffcc;
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 15px 35px;
+    font-size: 16px;
+    font-weight: bold;
+    background: linear-gradient(45deg, #00ffcc, #0072ff);
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    background: linear-gradient(45deg, #0072ff, #00ffcc);
+}
+#result {
+    margin-top: 20px;         
+    font-size: 22px;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    min-height: 30px;
+    letter-spacing: 0.5px;
+    display: block;       
+    color: white !important;         
+    padding: 5px 12px;
+    border-radius: 12px;
+    text-align: center;
+    background: transparent;     
+}
+.fade-in {
+    opacity: 1 !important;
+}
+
+@keyframes fadeInDown {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes slideIn {
+    from {opacity: 0; transform: translateY(50px);}
+    to {opacity: 1; transform: translateY(0);}
+}
